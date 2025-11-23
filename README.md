@@ -1,6 +1,6 @@
 # PolyFlowAI Orchestrator
 
-Multi-agent, self-optimizing DLP 樹脂回流分析平台，整合資料策展、批次推論、風險熱圖、主動學習推薦、修正版生成與實驗回饋，協助製程工程師即時掌握層別風險並閉環優化製程參數。
+Multi-agent & self-optimizing DLP 樹脂回流分析平台，整合資料策展、批次推論、風險熱圖、主動學習推薦、修正版生成與實驗回饋，協助製程工程師即時掌握層別風險並閉環優化製程參數。
 
 ## 特色功能
 
@@ -16,7 +16,7 @@ Multi-agent, self-optimizing DLP 樹脂回流分析平台，整合資料策展�
 | Path | 說明 |
 | --- | --- |
 | `backend/app.py` | FastAPI 入口，整合所有代理端點 |
-| `backend/*.py` | 子代理（`data_curator.py`, `acquisition.py`, `uncertainty.py`, `synthesizer.py`, `recommender.py`, `orchestrator.py`, …） |
+| `backend/*.py` | 子代理（`data_curator.py`/ `acquisition.py`/ `uncertainty.py`/ `synthesizer.py`/ `recommender.py`/ `orchestrator.py` …） |
 | `backend/model_artifacts/` | 儲存訓練後的模型與特徵設定 |
 | `backend/feedback_logs/` | 操作員回饋紀錄 (`entries.json`) |
 | `frontend/src/` | Vue 3 + Vite 單頁 UI（`App.vue` 與各 panel component） |
